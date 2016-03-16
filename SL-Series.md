@@ -1,16 +1,16 @@
 Welcome to the SL-Series wiki!
 
 The current Champs supported by SL are:
-Vayne
-Soraka
-Blitzcrank
-Kalista
-Jinx
-Aatrox
-Kindred
+-Vayne
+-Soraka
+-Blitzcrank
+-Kalista
+-Jinx
+-Aatrox
+-Kindred
 
 Added Utility:
-Humaninzer
-DmgDraw
-AntiChannel
-HitMe (NYI)
+-Humaninzer
+-DmgDraw
+-AntiChannel
+-HitMe (NYI)
