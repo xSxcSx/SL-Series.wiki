@@ -14,3 +14,5 @@ Added Utility:
 * DmgDraw
 * AntiChannel
 * HitMe (NYI)
+
+If you experience any bugs feel free to report them in the Bugtracker.
