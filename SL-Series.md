@@ -9,10 +9,14 @@ The current Champs supported by SL are:
 * Aatrox
 * Kindred
 
+***
+
 Added Utility:
 * Humaninzer
 * DmgDraw
 * AntiChannel
 * HitMe (NYI)
+
+***
 
 If you experience any bugs feel free to report them in the Bugtracker.
