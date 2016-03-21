@@ -1,0 +1,1 @@
+If you encounter errors or have suggestions feel free to add me in Skype _Logge-Louis_
