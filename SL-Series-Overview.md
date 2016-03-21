@@ -14,11 +14,14 @@ The current Champs supported by SL are:
 ***
 
 Added Utility:
+* Auto Level
+* Skin Changer
 * Humaninzer
 * DmgDraw
+* RangeDraw
 * AntiChannel
 * HitMe (Beta)
-* RL Info
+* Reallife Info
 * Activator
 
 ***
