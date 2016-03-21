@@ -8,6 +8,8 @@ The current Champs supported by SL are:
 * Jinx
 * Aatrox
 * Kindred
+* Nasus
+* VelKoz (Beta)
 
 ***
 
@@ -15,7 +17,9 @@ Added Utility:
 * Humaninzer
 * DmgDraw
 * AntiChannel
-* HitMe (NYI)
+* HitMe (Beta)
+* RL Info
+* Activator
 
 ***
 
